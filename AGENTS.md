@@ -1,6 +1,6 @@
 # Boom Warehouse — Agent Guidelines
 > Factory.ai AGENTS.md — read at every session start.
-> Product: Boom Warehouse | Repo: tabletman/boom-warehouse
+> Product: Boom Warehouse | Repo: bcperk/boom-warehouse
 
 ## What This Project Is
 

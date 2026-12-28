@@ -105,14 +105,14 @@ cd ~/public_html/wp-content/themes/
 
 Clone the repo directly:
 ```bash
-git clone https://github.com/tabletman/boom-warehouse.git boom-warehouse-repo
+git clone https://github.com/bcperk/boom-warehouse.git boom-warehouse-repo
 cp -r boom-warehouse-repo/wp-content/themes/boom-warehouse/ ./boom-warehouse/
 rm -rf boom-warehouse-repo
 ```
 
 If git isn't available, use this alternative:
 ```bash
-curl -L https://github.com/tabletman/boom-warehouse/archive/refs/heads/main.tar.gz -o /tmp/bw.tar.gz
+curl -L https://github.com/bcperk/boom-warehouse/archive/refs/heads/main.tar.gz -o /tmp/bw.tar.gz
 tar -xzf /tmp/bw.tar.gz -C /tmp/
 cp -r /tmp/boom-warehouse-main/wp-content/themes/boom-warehouse/ ./boom-warehouse/
 rm -rf /tmp/boom-warehouse-main /tmp/bw.tar.gz
@@ -131,12 +131,12 @@ You should see `style.css`, `functions.php`, `header.php`, etc.
 
 ```bash
 cd ~
-git clone https://github.com/tabletman/boom-warehouse.git boom-warehouse-repo
+git clone https://github.com/bcperk/boom-warehouse.git boom-warehouse-repo
 ```
 
 Or if git isn't available:
 ```bash
-curl -L https://github.com/tabletman/boom-warehouse/archive/refs/heads/main.tar.gz -o /tmp/bw.tar.gz
+curl -L https://github.com/bcperk/boom-warehouse/archive/refs/heads/main.tar.gz -o /tmp/bw.tar.gz
 tar -xzf /tmp/bw.tar.gz -C /tmp/
 cp -r /tmp/boom-warehouse-main ~/boom-warehouse-repo
 ```
