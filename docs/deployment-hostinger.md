@@ -67,7 +67,7 @@ bash /path/to/scripts/wp-create-sample-products.sh
 ssh root@{vps-ip}
 
 # Clone repo
-git clone https://github.com/tabletman/boom-warehouse.git
+git clone https://github.com/bcperk/boom-warehouse.git
 cd boom-warehouse/n8n
 
 # Configure environment
